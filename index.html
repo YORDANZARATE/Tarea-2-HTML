@@ -1,18 +1,290 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primer proyecto HTML</title>
+
+    <title>Sistema de Gestión de Ventas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f1f4f8;
+            color: #333;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        header {
+            background-color: #183153;
+            color: white;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+        }
+
+        nav {
+            background-color: #24476b;
+            padding: 14px 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 12px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            width: 90%;
+            max-width: 950px;
+            margin: 25px auto;
+        }
+
+        section, aside {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 9px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #183153;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #24476b;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin: 18px auto 0;
+            border-radius: 8px;
+        }
+
+        ul {
+            display: inline-block;
+            text-align: left;
+            padding-left: 22px;
+        }
+
+        li {
+            margin: 7px 0;
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 650px;
+            aspect-ratio: 16 / 9;
+            margin: 18px auto;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 8px;
+        }
+
+        .enlace-video {
+            display: inline-block;
+            background-color: #c4302b;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .enlace-video:hover {
+            background-color: #99231f;
+        }
+
+        footer {
+            background-color: #183153;
+            color: white;
+            padding: 22px 12px;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 8px 0;
+            }
+
+            section, aside {
+                padding: 20px 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Sistema de Gestión de Ventas</h1>
+    <header>
+        <h1>Sistema de Gestión de Ventas</h1>
+        <p>Una plataforma para administrar negocios de manera eficiente.</p>
+    </header>
 
-    <h2>Plataforma para administrar clientes, productos y facturación</h2>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Quiénes Somos</a>
+        <a href="#servicios">Servicios y Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 
-    <h3>Desarrollado por: Yordan Zarate</h3>
+    <main>
+
+        <section id="inicio">
+            <h2>Inicio</h2>
+
+            <p>
+                Bienvenidos a nuestro Sistema de Gestión de Ventas.
+                Esta plataforma está diseñada para facilitar la administración
+                de pequeños y medianos negocios. Nuestro objetivo es ofrecer
+                herramientas que permitan organizar las actividades comerciales,
+                controlar los productos disponibles y gestionar las ventas
+                de una manera sencilla y ordenada.
+            </p>
+        </section>
+
+        <section id="nosotros">
+            <h2>Quiénes Somos</h2>
+
+            <article>
+                <h3>Sobre nuestro proyecto</h3>
+
+                <p>
+                    Somos un proyecto enfocado en el desarrollo de una
+                    plataforma web para mejorar la administración de los
+                    negocios y sus procesos comerciales. El sistema busca
+                    facilitar el registro de clientes, el control de
+                    inventarios y la organización de las ventas. También
+                    permite mantener información de los productos y
+                    consultar datos importantes para una mejor gestión.
+                    Nuestra propuesta nace de la necesidad de utilizar
+                    herramientas tecnológicas que ayuden a optimizar
+                    el tiempo y los recursos de los emprendedores.
+                    Mediante este proyecto queremos demostrar cómo las
+                    aplicaciones web pueden contribuir al crecimiento
+                    de los negocios, ofreciendo una experiencia sencilla,
+                    organizada y accesible para sus usuarios.
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1000"
+                    alt="Persona realizando una operación comercial">
+            </article>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios y Productos</h2>
+
+            <ul>
+                <li>Registro y administración de clientes.</li>
+                <li>Control de inventario de productos.</li>
+                <li>Gestión de ventas y facturación.</li>
+                <li>Organización de información comercial.</li>
+                <li>Consulta de reportes de ventas.</li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <p>Correo electrónico: Zarateyordan@outllok.com</p>
+            <p>Teléfono: 0983498360</p>
+            <p>Dirección: Quito, Ecuador</p>
+
+            <p>
+                Redes sociales:
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a> |
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            </p>
+        </section>
+
+        <section id="video">
+            <h2>Video relacionado con nuestro proyecto</h2>
+
+            <div class="video-container">
+
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/xRr8GgV6D_E"
+    title="Video relacionado con gestión de ventas"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+</iframe>
+
+              
+
+            </div>
+
+            <p>
+                Si el video no se reproduce, puedes verlo directamente
+                en YouTube.
+            </p>
+
+            <a
+                class="enlace-video"
+                href="https://youtu.be/xRr8GgV6D_E"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Ver video en YouTube
+
+            </a>
+        </section>
+
+        <aside>
+            <h3>Información adicional</h3>
+
+            <p>
+                La tecnología permite mejorar los procesos comerciales,
+                organizar la información y facilitar la administración
+                de los emprendimientos.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Desarrollado por: Yordan Zarate</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+        <p>Año: 2026</p>
+        <p>Todos los derechos reservados.</p>
+    </footer>
 
 </body>
 </html>
